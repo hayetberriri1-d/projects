@@ -1,0 +1,88 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/pdfs/10791ac6-33f0-4fdb-8452-2177ee663c74.3frxhphh19.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\pdfs\10791ac6-33f0-4fdb-8452-2177ee663c74.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"3frxhphh19"},{"Name":"integrity","Value":"sha256-Dw49gUwZ9zoaB/sXbUTEGN19ECWbazTQk8HGlOuAYrA="},{"Name":"label","Value":"_content/ElearningAPI/uploads/pdfs/10791ac6-33f0-4fdb-8452-2177ee663c74.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"55931"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022Dw49gUwZ9zoaB/sXbUTEGN19ECWbazTQk8HGlOuAYrA=\u0022"},{"Name":"Last-Modified","Value":"Sun, 19 Apr 2026 09:24:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/pdfs/10791ac6-33f0-4fdb-8452-2177ee663c74.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\pdfs\10791ac6-33f0-4fdb-8452-2177ee663c74.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Dw49gUwZ9zoaB/sXbUTEGN19ECWbazTQk8HGlOuAYrA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"55931"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022Dw49gUwZ9zoaB/sXbUTEGN19ECWbazTQk8HGlOuAYrA=\u0022"},{"Name":"Last-Modified","Value":"Sun, 19 Apr 2026 09:24:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/pdfs/9afcb013-b631-4c11-884c-7b509906b331.5t4pmfzbrh.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\pdfs\9afcb013-b631-4c11-884c-7b509906b331.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5t4pmfzbrh"},{"Name":"integrity","Value":"sha256-mUYwk\u002B8uuo9KmXVVT/H1a\u002Bh61PO2ed5jt8uL3b2nrGU="},{"Name":"label","Value":"_content/ElearningAPI/uploads/pdfs/9afcb013-b631-4c11-884c-7b509906b331.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4600092"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022mUYwk\u002B8uuo9KmXVVT/H1a\u002Bh61PO2ed5jt8uL3b2nrGU=\u0022"},{"Name":"Last-Modified","Value":"Sun, 19 Apr 2026 04:43:47 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/pdfs/9afcb013-b631-4c11-884c-7b509906b331.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\pdfs\9afcb013-b631-4c11-884c-7b509906b331.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-mUYwk\u002B8uuo9KmXVVT/H1a\u002Bh61PO2ed5jt8uL3b2nrGU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4600092"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022mUYwk\u002B8uuo9KmXVVT/H1a\u002Bh61PO2ed5jt8uL3b2nrGU=\u0022"},{"Name":"Last-Modified","Value":"Sun, 19 Apr 2026 04:43:47 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/pdfs/b2e6900c-823c-45bc-8959-27afc47fe3cc.6z3hrj1hxx.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\pdfs\b2e6900c-823c-45bc-8959-27afc47fe3cc.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"6z3hrj1hxx"},{"Name":"integrity","Value":"sha256-YqVwFTQC2NMm/GXBzGEXFEVmRTh1vhEOmzMGfAC/nbA="},{"Name":"label","Value":"_content/ElearningAPI/uploads/pdfs/b2e6900c-823c-45bc-8959-27afc47fe3cc.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1371180"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022YqVwFTQC2NMm/GXBzGEXFEVmRTh1vhEOmzMGfAC/nbA=\u0022"},{"Name":"Last-Modified","Value":"Sun, 19 Apr 2026 20:55:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/pdfs/b2e6900c-823c-45bc-8959-27afc47fe3cc.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\pdfs\b2e6900c-823c-45bc-8959-27afc47fe3cc.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-YqVwFTQC2NMm/GXBzGEXFEVmRTh1vhEOmzMGfAC/nbA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1371180"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022YqVwFTQC2NMm/GXBzGEXFEVmRTh1vhEOmzMGfAC/nbA=\u0022"},{"Name":"Last-Modified","Value":"Sun, 19 Apr 2026 20:55:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/pdfs/b94ef229-1ad8-4739-a116-9a96921691ad.5t4pmfzbrh.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\pdfs\b94ef229-1ad8-4739-a116-9a96921691ad.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5t4pmfzbrh"},{"Name":"integrity","Value":"sha256-mUYwk\u002B8uuo9KmXVVT/H1a\u002Bh61PO2ed5jt8uL3b2nrGU="},{"Name":"label","Value":"_content/ElearningAPI/uploads/pdfs/b94ef229-1ad8-4739-a116-9a96921691ad.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4600092"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022mUYwk\u002B8uuo9KmXVVT/H1a\u002Bh61PO2ed5jt8uL3b2nrGU=\u0022"},{"Name":"Last-Modified","Value":"Sun, 19 Apr 2026 09:30:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/pdfs/b94ef229-1ad8-4739-a116-9a96921691ad.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\pdfs\b94ef229-1ad8-4739-a116-9a96921691ad.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-mUYwk\u002B8uuo9KmXVVT/H1a\u002Bh61PO2ed5jt8uL3b2nrGU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4600092"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022mUYwk\u002B8uuo9KmXVVT/H1a\u002Bh61PO2ed5jt8uL3b2nrGU=\u0022"},{"Name":"Last-Modified","Value":"Sun, 19 Apr 2026 09:30:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/videos/4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.8pu5f0ajni.mp4">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\videos\4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.mp4'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"8pu5f0ajni"},{"Name":"integrity","Value":"sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="},{"Name":"label","Value":"_content/ElearningAPI/uploads/videos/4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.mp4"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"13709037"},{"Name":"Content-Type","Value":"video/mp4"},{"Name":"ETag","Value":"\u0022rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 16 Apr 2026 04:50:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/videos/4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.mp4">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\videos\4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.mp4'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"13709037"},{"Name":"Content-Type","Value":"video/mp4"},{"Name":"ETag","Value":"\u0022rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 16 Apr 2026 04:50:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/videos/7c965c8a-36cc-439e-bdd7-7684b820d9ba.8pu5f0ajni.mp4">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\videos\7c965c8a-36cc-439e-bdd7-7684b820d9ba.mp4'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"8pu5f0ajni"},{"Name":"integrity","Value":"sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="},{"Name":"label","Value":"_content/ElearningAPI/uploads/videos/7c965c8a-36cc-439e-bdd7-7684b820d9ba.mp4"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"13709037"},{"Name":"Content-Type","Value":"video/mp4"},{"Name":"ETag","Value":"\u0022rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 16 Apr 2026 04:56:13 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/videos/7c965c8a-36cc-439e-bdd7-7684b820d9ba.mp4">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\videos\7c965c8a-36cc-439e-bdd7-7684b820d9ba.mp4'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"13709037"},{"Name":"Content-Type","Value":"video/mp4"},{"Name":"ETag","Value":"\u0022rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 16 Apr 2026 04:56:13 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/videos/ceae652b-7f0b-4590-aa92-51f070ab6065.8pu5f0ajni.mp4">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\videos\ceae652b-7f0b-4590-aa92-51f070ab6065.mp4'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"8pu5f0ajni"},{"Name":"integrity","Value":"sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="},{"Name":"label","Value":"_content/ElearningAPI/uploads/videos/ceae652b-7f0b-4590-aa92-51f070ab6065.mp4"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"13709037"},{"Name":"Content-Type","Value":"video/mp4"},{"Name":"ETag","Value":"\u0022rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 16 Apr 2026 04:45:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElearningAPI/uploads/videos/ceae652b-7f0b-4590-aa92-51f070ab6065.mp4">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\videos\ceae652b-7f0b-4590-aa92-51f070ab6065.mp4'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"13709037"},{"Name":"Content-Type","Value":"video/mp4"},{"Name":"ETag","Value":"\u0022rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 16 Apr 2026 04:45:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

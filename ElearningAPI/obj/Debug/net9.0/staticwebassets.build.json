@@ -1,0 +1,743 @@
+{
+  "Version": 1,
+  "Hash": "WFcshUEhpqm0kqegXWTjLT7Kr0QbV7qBRdvcCgY9Ldc=",
+  "Source": "ElearningAPI",
+  "BasePath": "_content/ElearningAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ElearningAPI\\wwwroot",
+      "Source": "ElearningAPI",
+      "ContentRoot": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\",
+      "BasePath": "_content/ElearningAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\10791ac6-33f0-4fdb-8452-2177ee663c74.pdf",
+      "SourceId": "ElearningAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\",
+      "BasePath": "_content/ElearningAPI",
+      "RelativePath": "uploads/pdfs/10791ac6-33f0-4fdb-8452-2177ee663c74#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3frxhphh19",
+      "Integrity": "Dw49gUwZ9zoaB/sXbUTEGN19ECWbazTQk8HGlOuAYrA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pdfs\\10791ac6-33f0-4fdb-8452-2177ee663c74.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\9afcb013-b631-4c11-884c-7b509906b331.pdf",
+      "SourceId": "ElearningAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\",
+      "BasePath": "_content/ElearningAPI",
+      "RelativePath": "uploads/pdfs/9afcb013-b631-4c11-884c-7b509906b331#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5t4pmfzbrh",
+      "Integrity": "mUYwk+8uuo9KmXVVT/H1a+h61PO2ed5jt8uL3b2nrGU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pdfs\\9afcb013-b631-4c11-884c-7b509906b331.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\b2e6900c-823c-45bc-8959-27afc47fe3cc.pdf",
+      "SourceId": "ElearningAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\",
+      "BasePath": "_content/ElearningAPI",
+      "RelativePath": "uploads/pdfs/b2e6900c-823c-45bc-8959-27afc47fe3cc#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6z3hrj1hxx",
+      "Integrity": "YqVwFTQC2NMm/GXBzGEXFEVmRTh1vhEOmzMGfAC/nbA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pdfs\\b2e6900c-823c-45bc-8959-27afc47fe3cc.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\b94ef229-1ad8-4739-a116-9a96921691ad.pdf",
+      "SourceId": "ElearningAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\",
+      "BasePath": "_content/ElearningAPI",
+      "RelativePath": "uploads/pdfs/b94ef229-1ad8-4739-a116-9a96921691ad#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5t4pmfzbrh",
+      "Integrity": "mUYwk+8uuo9KmXVVT/H1a+h61PO2ed5jt8uL3b2nrGU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\pdfs\\b94ef229-1ad8-4739-a116-9a96921691ad.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\videos\\4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.mp4",
+      "SourceId": "ElearningAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\",
+      "BasePath": "_content/ElearningAPI",
+      "RelativePath": "uploads/videos/4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16#[.{fingerprint}]?.mp4",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8pu5f0ajni",
+      "Integrity": "rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\videos\\4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.mp4"
+    },
+    {
+      "Identity": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\videos\\7c965c8a-36cc-439e-bdd7-7684b820d9ba.mp4",
+      "SourceId": "ElearningAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\",
+      "BasePath": "_content/ElearningAPI",
+      "RelativePath": "uploads/videos/7c965c8a-36cc-439e-bdd7-7684b820d9ba#[.{fingerprint}]?.mp4",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8pu5f0ajni",
+      "Integrity": "rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\videos\\7c965c8a-36cc-439e-bdd7-7684b820d9ba.mp4"
+    },
+    {
+      "Identity": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\videos\\ceae652b-7f0b-4590-aa92-51f070ab6065.mp4",
+      "SourceId": "ElearningAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\",
+      "BasePath": "_content/ElearningAPI",
+      "RelativePath": "uploads/videos/ceae652b-7f0b-4590-aa92-51f070ab6065#[.{fingerprint}]?.mp4",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8pu5f0ajni",
+      "Integrity": "rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\videos\\ceae652b-7f0b-4590-aa92-51f070ab6065.mp4"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "uploads/pdfs/10791ac6-33f0-4fdb-8452-2177ee663c74.3frxhphh19.pdf",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\10791ac6-33f0-4fdb-8452-2177ee663c74.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55931"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Dw49gUwZ9zoaB/sXbUTEGN19ECWbazTQk8HGlOuAYrA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 19 Apr 2026 09:24:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3frxhphh19"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pdfs/10791ac6-33f0-4fdb-8452-2177ee663c74.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Dw49gUwZ9zoaB/sXbUTEGN19ECWbazTQk8HGlOuAYrA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pdfs/10791ac6-33f0-4fdb-8452-2177ee663c74.pdf",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\10791ac6-33f0-4fdb-8452-2177ee663c74.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55931"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Dw49gUwZ9zoaB/sXbUTEGN19ECWbazTQk8HGlOuAYrA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 19 Apr 2026 09:24:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Dw49gUwZ9zoaB/sXbUTEGN19ECWbazTQk8HGlOuAYrA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pdfs/9afcb013-b631-4c11-884c-7b509906b331.5t4pmfzbrh.pdf",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\9afcb013-b631-4c11-884c-7b509906b331.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4600092"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mUYwk+8uuo9KmXVVT/H1a+h61PO2ed5jt8uL3b2nrGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 19 Apr 2026 04:43:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5t4pmfzbrh"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pdfs/9afcb013-b631-4c11-884c-7b509906b331.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mUYwk+8uuo9KmXVVT/H1a+h61PO2ed5jt8uL3b2nrGU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pdfs/9afcb013-b631-4c11-884c-7b509906b331.pdf",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\9afcb013-b631-4c11-884c-7b509906b331.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4600092"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mUYwk+8uuo9KmXVVT/H1a+h61PO2ed5jt8uL3b2nrGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 19 Apr 2026 04:43:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mUYwk+8uuo9KmXVVT/H1a+h61PO2ed5jt8uL3b2nrGU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pdfs/b2e6900c-823c-45bc-8959-27afc47fe3cc.6z3hrj1hxx.pdf",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\b2e6900c-823c-45bc-8959-27afc47fe3cc.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1371180"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YqVwFTQC2NMm/GXBzGEXFEVmRTh1vhEOmzMGfAC/nbA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 19 Apr 2026 20:55:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6z3hrj1hxx"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pdfs/b2e6900c-823c-45bc-8959-27afc47fe3cc.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YqVwFTQC2NMm/GXBzGEXFEVmRTh1vhEOmzMGfAC/nbA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pdfs/b2e6900c-823c-45bc-8959-27afc47fe3cc.pdf",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\b2e6900c-823c-45bc-8959-27afc47fe3cc.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1371180"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YqVwFTQC2NMm/GXBzGEXFEVmRTh1vhEOmzMGfAC/nbA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 19 Apr 2026 20:55:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YqVwFTQC2NMm/GXBzGEXFEVmRTh1vhEOmzMGfAC/nbA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pdfs/b94ef229-1ad8-4739-a116-9a96921691ad.5t4pmfzbrh.pdf",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\b94ef229-1ad8-4739-a116-9a96921691ad.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4600092"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mUYwk+8uuo9KmXVVT/H1a+h61PO2ed5jt8uL3b2nrGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 19 Apr 2026 09:30:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5t4pmfzbrh"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/pdfs/b94ef229-1ad8-4739-a116-9a96921691ad.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mUYwk+8uuo9KmXVVT/H1a+h61PO2ed5jt8uL3b2nrGU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/pdfs/b94ef229-1ad8-4739-a116-9a96921691ad.pdf",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\pdfs\\b94ef229-1ad8-4739-a116-9a96921691ad.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4600092"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mUYwk+8uuo9KmXVVT/H1a+h61PO2ed5jt8uL3b2nrGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 19 Apr 2026 09:30:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mUYwk+8uuo9KmXVVT/H1a+h61PO2ed5jt8uL3b2nrGU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/videos/4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.8pu5f0ajni.mp4",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\videos\\4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.mp4",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13709037"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "video/mp4"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 16 Apr 2026 04:50:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8pu5f0ajni"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/videos/4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.mp4"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/videos/4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.mp4",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\videos\\4ad0911a-1f14-4f73-99f0-ab3b3b4c1e16.mp4",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13709037"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "video/mp4"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 16 Apr 2026 04:50:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/videos/7c965c8a-36cc-439e-bdd7-7684b820d9ba.8pu5f0ajni.mp4",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\videos\\7c965c8a-36cc-439e-bdd7-7684b820d9ba.mp4",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13709037"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "video/mp4"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 16 Apr 2026 04:56:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8pu5f0ajni"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/videos/7c965c8a-36cc-439e-bdd7-7684b820d9ba.mp4"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/videos/7c965c8a-36cc-439e-bdd7-7684b820d9ba.mp4",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\videos\\7c965c8a-36cc-439e-bdd7-7684b820d9ba.mp4",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13709037"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "video/mp4"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 16 Apr 2026 04:56:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/videos/ceae652b-7f0b-4590-aa92-51f070ab6065.8pu5f0ajni.mp4",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\videos\\ceae652b-7f0b-4590-aa92-51f070ab6065.mp4",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13709037"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "video/mp4"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 16 Apr 2026 04:45:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8pu5f0ajni"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/videos/ceae652b-7f0b-4590-aa92-51f070ab6065.mp4"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/videos/ceae652b-7f0b-4590-aa92-51f070ab6065.mp4",
+      "AssetFile": "C:\\Users\\ASUS\\projects\\ElearningAPI\\wwwroot\\uploads\\videos\\ceae652b-7f0b-4590-aa92-51f070ab6065.mp4",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13709037"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "video/mp4"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 16 Apr 2026 04:45:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rPl4wRQmklEze9g9xqgKzBui6Z7dE1bI5xBZZgNbBy4="
+        }
+      ]
+    }
+  ]
+}
